@@ -21,7 +21,7 @@ Cada archivo `ifcfg-*` corresponde a una interfaz de red específica. Por ejempl
 
 ### 2. Ejemplo de un Archivo de Configuración `ifcfg`
 Un archivo típico `ifcfg` para configurar una interfaz estática se vería así:
-```
+```bash
 DEVICE=enp2
 BOOTPROTO=static
 ONBOOT=yes
@@ -43,5 +43,4 @@ nmcli device status
 Para aplicar los cambios de configuración de red, usa `nmcli`, el cliente de línea de comandos de NetworkManager:
 ```bash
 nmcli connection reload
-nmcli connection up eth0
-``
+nmcli connection up enp2
