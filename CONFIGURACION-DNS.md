@@ -124,8 +124,8 @@ Para configurar un servidor DNS con BIND en AlmaLinux, primero instala el paquet
    @       IN  NS      ns1.net.com.
 
    ; Registros PTR
-   10      IN  PTR     ns1.net.com.
-   20      IN  PTR     www.net.com.
+   5      IN  PTR     ns1.net.com.
+   10      IN  PTR     www.net.com.
    ```
 
 4. Guarda y cierra el archivo.
