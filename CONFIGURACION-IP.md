@@ -32,13 +32,13 @@ DNS1=192.168.1.5
 DNS2=8.8.8.8
 DNS3=8.8.4.4
 ```
-* 1. `DEVICE=enp2` es el nombre de nuestro adaptador de red.
-* 1. `BOOTPROTO=static` indica que la dirección ip a sido configurada manualmente.
-* 1. `ONBOOT=yes` indica que la interfaz se inicia cuando el sistema arranque.
-* 1. `IPADDR=192.168.1.5` es la dirección ip que se le asigno a la red.
-* 1. `NETMASK=255.255.255.0` es la mascara de subred, nos indica que rango red se puede utilizar en este caso seria de 192.168.1.1 a 192.168.1.254.
-* 1. `GATEWAY=192.168.1.1` es la puerta de enlace con la que se comunicara a otros dispositivos o redes.
-* 1. `DNS 1,2,3` servicios dns, este traduce los nombres de dominio.
+* `DEVICE=enp2` es el nombre de nuestro adaptador de red.
+* `BOOTPROTO=static` indica que la dirección ip a sido configurada manualmente.
+* `ONBOOT=yes` indica que la interfaz se inicia cuando el sistema arranque.
+* `IPADDR=192.168.1.5` es la dirección ip que se le asigno a la red.
+* `NETMASK=255.255.255.0` es la mascara de subred, nos indica que rango red se puede utilizar en este caso seria de 192.168.1.1 a 192.168.1.254.
+* `GATEWAY=192.168.1.1` es la puerta de enlace con la que se comunicara a otros dispositivos o redes.
+* `DNS 1,2,3` servicios dns, este traduce los nombres de dominio.
 ***
 
 
