@@ -5,11 +5,11 @@ Primero, identifica el nombre de la interfaz de red con el comando:
 ip a
 ```
 
-Esto mostrará todas las interfaces de red. Busca la interfaz de red activa, como `eth0`, `ens33`, o similar.
+Esto mostrará todas las interfaces de red. Busca la interfaz de red activa, como `eth*`, `enp*`, o similar.
 
 #### Editar el archivo de configuración manualmente
 
-En **AlmaLinux** y otras distribuciones de Linux basadas en **RHEL (Red Hat Enterprise Linux)**, el comando `ifcfg` se usaba tradicionalmente para configurar interfaces de red en versiones más antiguas de RHEL/CentOS. Sin embargo, en versiones recientes y en AlmaLinux 8 en adelante, la configuración de red ha migrado a **NetworkManager**, y el archivo de configuración `ifcfg-*` aún existe pero se usa de forma algo distinta y en combinación con `nmcli` o `nmtui`.
+En `AlmaLinux` y otras distribuciones Linux basadas en RHEL, la configuración de red ha evolucionado de usar `ifcfg` (en versiones más antiguas) a usar NetworkManager. Aunque el archivo `ifcfg-*` aún existe, se utiliza principalmente en conjunto con `nmcli o nmtui` para gestionar la configuración de red.
 
 ### 1. Ubicación de los Archivos `ifcfg`
 Los archivos de configuración de red todavía se encuentran en:
@@ -21,7 +21,7 @@ Cada archivo `ifcfg-*` corresponde a una interfaz de red específica. Por ejempl
 
 ### 2. Ejemplo de un Archivo de Configuración `ifcfg`
 Un archivo típico `ifcfg` para configurar una interfaz estática se vería así:
-```bash
+```ini
 DEVICE=enp2
 BOOTPROTO=static
 ONBOOT=yes
@@ -32,6 +32,13 @@ DNS1=192.168.1.5
 DNS2=8.8.8.8
 DNS3=8.8.4.4
 ```
+`DEVICE=enp2` es el nombre de nuestro adaptador de red.
+`BOOTPROTO=static` indica que la dirección ip a sido configurada manualmente.
+`ONBOOT=yes` indica que la interfaz se inicia cuando el sistema arranque.
+`IPADDR=192.168.1.5` es la dirección ip que se le asigno a la red.
+`NETMASK=255.255.255.0` es la mascara de subred, nos indica que rango red se puede utilizar en este caso seria de 192.168.1.1 a 192.168.1.254.
+`GATEWAY=192.168.1.1` es la puerta de enlace con la que se comunicara a otros dispositivos o redes.
+`DNS 1,2,3` servicios dns, este traduce los nombres de dominio.
 
 ### 3. Consultar el Estado de las Interfaces
 Para verificar el estado de una interfaz:
