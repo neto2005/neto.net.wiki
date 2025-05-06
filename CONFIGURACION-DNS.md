@@ -164,7 +164,7 @@ sudo firewall-cmd --reload
 2. Verifica los archivos de zona para asegurarte de que no contienen errores de sintaxis:
 
    ```bash
-   named-checkzone example.com /var/named/example.com.db
+   named-checkzone example.com /var/named/net.com.db
    named-checkzone 1.168.192.in-addr.arpa /var/named/192.168.1.db
    ```
 
@@ -173,7 +173,7 @@ sudo firewall-cmd --reload
 Desde una máquina cliente, puedes probar la resolución de nombres usando el comando `dig`:
 
 ```bash
-dig @ip_del_servidor_dns www.example.com
+dig @192.168.1.5 www.net.com
 ```
 
 Si todo está configurado correctamente, el servidor DNS debería responder con la dirección IP correspondiente para `www.example.com`.
