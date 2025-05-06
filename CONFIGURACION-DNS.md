@@ -1,7 +1,6 @@
-# Servidor DNS
+## Servidor DNS
 
 Para configurar un servidor DNS con BIND en AlmaLinux, primero instala el paquete BIND utilizando el gestor de paquetes `dnf`. Luego, configura el archivo `/etc/named.conf` con las opciones deseadas para el servidor DNS, como los nombres de dominio y las direcciones IP. Finalmente, inicia el servicio named y configura el firewall para permitir el tráfico de DNS.
----
 
 ### Paso 1: Instala BIND
 
