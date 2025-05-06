@@ -59,6 +59,8 @@ Para configurar un servidor DNS con BIND en AlmaLinux, primero instala el paquet
        allow-update { none; };
    };
    ```
+# Configura una zona DNS para "net.com" como servidor maestro, usando el archivo "/var/named/net.com.db" 
+# y sin permitir actualizaciones dinámicas.
 
 2. Crea el archivo de zona:
 
